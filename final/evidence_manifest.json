@@ -1,0 +1,22 @@
+{
+  "python": "3.12.16",
+  "model": "MODEL_NOT_RUN",
+  "edition": 2,
+  "eligible": 8,
+  "methods": [
+    "keyword",
+    "sparse",
+    "hybrid"
+  ],
+  "stamp": "150639e2c9a7b442247f7c3805a8591ee7a2fe22d53f7ba02dfbb0e94a30349b",
+  "sha256": {
+    "data/handbook.json": "2a12ea217fd35c28e3a0a6f7801cf2b1be9a1563da685836d25c17686a77f800",
+    "data/manifest.json": "ccde12a552cededb2abadbd164da0e12d95b47d889498b9700d5224337f0c9d7",
+    "fixtures/questions.json": "fdd25e29819dcf5a10ccf74ae4e58fa950d1e7e4444c64008a61f90c4c821efe",
+    "questions.py": "f5bbb7196e7dbd7b7b06ad49a6f9fc1670ce683232d970f5d7c9c6c36ab678e4",
+    "index.json": "2d0e0d763b6a138cfb21361f7fb63980d53ddbfa98376ae16141539569943d2e",
+    "retrieve.py": "36956c52ca1f46173108459a2fa2377ea3677b055da6a1a5f644138cbf51efba",
+    "context.py": "aff904c15abcfb4f00b927866bfb26febe5e2d5ff14933ad64b0712d558677c9",
+    "main.py": "ccf83167d835473871c3d142f83a17728e7dd1b85bcb0bc2c817eaa2e9946aae"
+  }
+}

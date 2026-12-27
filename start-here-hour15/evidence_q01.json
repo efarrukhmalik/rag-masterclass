@@ -1,0 +1,56 @@
+{
+  "question": "When does the equipment desk close on Saturdays?",
+  "mode": "keyword",
+  "status": "EVIDENCE_ONLY",
+  "top_k": 3,
+  "hits": [
+    {
+      "doc_id": "MD-02",
+      "revision": 1,
+      "heading": "Equipment return",
+      "text": "The equipment desk closes at 4:30 p.m. on Saturdays. Return loan items by then.",
+      "source_file": "handbook.json",
+      "provenance": "manifest.json#MD-02@1",
+      "status": "approved",
+      "active": true,
+      "access": "public",
+      "sha256": "a45ae76d45a7e498c18cc338d698cf8f423f74f5c06192df5e7ce6066c54d65d",
+      "source_id": "MD-02@1",
+      "chunk_id": "MD-02@1#01",
+      "score": 3,
+      "rank": 1
+    },
+    {
+      "doc_id": "MD-01",
+      "revision": 1,
+      "heading": "Visitor desk",
+      "text": "The visitor desk opens at 9:00 a.m. on Saturdays.",
+      "source_file": "handbook.json",
+      "provenance": "manifest.json#MD-01@1",
+      "status": "approved",
+      "active": true,
+      "access": "public",
+      "sha256": "2aed326784f25d0d7760cc2df1f280750a672e7b773734a05c7ff16b052e5488",
+      "source_id": "MD-01@1",
+      "chunk_id": "MD-01@1#01",
+      "score": 2,
+      "rank": 2
+    },
+    {
+      "doc_id": "MD-08",
+      "revision": 1,
+      "heading": "Lost loan items",
+      "text": "A lost loan item must be reported to the equipment desk before leaving.",
+      "source_file": "handbook.json",
+      "provenance": "manifest.json#MD-08@1",
+      "status": "approved",
+      "active": true,
+      "access": "public",
+      "sha256": "d830d549c784994589cf6ab5443145edae4a941047a5ddf43697d44ca68383f9",
+      "source_id": "MD-08@1",
+      "chunk_id": "MD-08@1#01",
+      "score": 2,
+      "rank": 3
+    }
+  ]
+}

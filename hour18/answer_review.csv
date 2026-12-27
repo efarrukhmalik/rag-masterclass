@@ -1,0 +1,6 @@
+case,origin,structure,human,disposition
+Q01,FIXTURE,PASS,supported,correct
+Q02,FIXTURE,PASS,supported,correct
+Q03,FIXTURE,PASS,contradiction,hold
+Q09,MANUAL,NA,no supporting source,correct refusal
+Q03,MANUAL correction,PASS,at most 12,corrected

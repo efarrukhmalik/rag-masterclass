@@ -1,0 +1,13 @@
+id,question,required,target,ranked,keyword_status,hit1,all1,all2,generation
+Q01,When does the equipment desk close on Saturdays?,MD-02@2,Saturday equipment close 5:00 p.m.,MD-02@2 MD-01@1 MD-08@1,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q02,How far in advance must volunteers reserve binoculars?,MD-03@1,At least one day before a guided walk,MD-03@1,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q03,How many people can the group room hold?,MD-04@1,Group room at most 12 people,MD-04@1 MD-06@1,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q04,When should you check in at the visitor desk before a guided walk?,MD-05@1,Visitor desk 15 minutes before departure,MD-05@1 MD-01@1 MD-03@1,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q05,How much notice is required to cancel group room reservations?,MD-06@1,At least 24 hours before the booking,MD-06@1 MD-04@1,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q06,Where are water refills available?,MD-07@1,Water at the visitor desk,MD-07@1,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q07,Where must a lost loan item be reported?,MD-08@1,Equipment desk before leaving,MD-08@1 MD-02@2,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q08,When does the visitor desk open on Saturdays?,MD-01@1,Visitor opens Saturday 9:00 a.m.,MD-01@1 MD-02@2 MD-05@1,EVIDENCE_ONLY,1,1,1,MODEL_NOT_RUN
+Q09,What is the parking fee?,,NOT_FOUND,,NOT_FOUND,NA,NA,NA,MODEL_NOT_RUN
+Q10,When does the equipment desk close on Saturdays and how many people can the group room hold?,MD-02@2 MD-04@1,Saturday 5:00 p.m. and at most 12,MD-02@2 MD-04@1 MD-01@1,EVIDENCE_ONLY,1,0,1,MODEL_NOT_RUN
+Q11,Does the equipment desk charge a replacement fee for lost loan items?,,NOT_FOUND,MD-02@2 MD-08@1 MD-01@1,EVIDENCE_ONLY,NA,NA,NA,MODEL_NOT_RUN
+Q12,When does the desk open?,,NEEDS_CLARIFICATION,MD-01@1 MD-02@2 MD-05@1,EVIDENCE_ONLY,NA,NA,NA,MODEL_NOT_RUN

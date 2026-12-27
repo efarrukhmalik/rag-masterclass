@@ -1,0 +1,123 @@
+{
+  "vocab": [
+    "00",
+    "12",
+    "15",
+    "24",
+    "30",
+    "4",
+    "9",
+    "available",
+    "binoculars",
+    "booking",
+    "cancelled",
+    "check",
+    "closes",
+    "day",
+    "departure",
+    "desk",
+    "equipment",
+    "group",
+    "guided",
+    "holds",
+    "hours",
+    "item",
+    "items",
+    "leaving",
+    "loan",
+    "lost",
+    "m",
+    "minutes",
+    "one",
+    "opens",
+    "p",
+    "people",
+    "refills",
+    "reported",
+    "reservations",
+    "reserve",
+    "return",
+    "room",
+    "saturdays",
+    "visitor",
+    "volunteers",
+    "walk",
+    "water"
+  ],
+  "bits": {
+    "MD-01@1#01": [
+      0,
+      6,
+      15,
+      26,
+      29,
+      38,
+      39
+    ],
+    "MD-02@1#01": [
+      4,
+      5,
+      12,
+      15,
+      16,
+      22,
+      24,
+      26,
+      30,
+      36,
+      38
+    ],
+    "MD-03@1#01": [
+      8,
+      13,
+      18,
+      28,
+      35,
+      40,
+      41
+    ],
+    "MD-04@1#01": [
+      1,
+      17,
+      19,
+      31,
+      37
+    ],
+    "MD-05@1#01": [
+      2,
+      11,
+      14,
+      15,
+      18,
+      27,
+      39,
+      41
+    ],
+    "MD-06@1#01": [
+      3,
+      9,
+      10,
+      17,
+      20,
+      34,
+      37
+    ],
+    "MD-07@1#01": [
+      7,
+      15,
+      32,
+      39,
+      42
+    ],
+    "MD-08@1#01": [
+      15,
+      16,
+      21,
+      23,
+      24,
+      25,
+      33
+    ]
+  },
+  "stamp": "84c3ad96fb12b9fb29187a8a4e47a2c0d8c1094f6be15880e3bfaef64e9e310c"
+}

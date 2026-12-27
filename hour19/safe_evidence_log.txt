@@ -1,0 +1,2 @@
+Case A | keyword | eligible 8 | 0 results | NOT_FOUND
+Case B | hybrid | eligible 8 | 3 results | EVIDENCE_ONLY | MD-02@2

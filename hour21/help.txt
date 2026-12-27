@@ -1,0 +1,17 @@
+usage: main.py [-h] [--mode {keyword,sparse,hybrid}] [--top-k TOP_K]
+               [--model MODEL] [--pin PIN] [--review]
+               {search,ask} question
+
+Read the Maple Dune handbook
+
+positional arguments:
+  {search,ask}
+  question              One quoted question
+
+options:
+  -h, --help            show this help message and exit
+  --mode {keyword,sparse,hybrid}
+  --top-k TOP_K
+  --model MODEL         Local tag
+  --pin PIN             Full digest
+  --review              Private local draft inspection

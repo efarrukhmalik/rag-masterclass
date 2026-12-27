@@ -1,0 +1,32 @@
+Maple Dune Volunteer Handbook • Four public, approved, active cards • MANUAL
+
+MD-01@1 | Visitor desk | The visitor desk opens at 9:00 a.m. on Saturdays.
+MD-02@1 | Equipment return | The equipment desk closes at 4:30 p.m. on Saturdays. Return loan items by then.
+MD-03@1 | Binoculars | Volunteers must reserve binoculars at least one day before a guided walk.
+MD-04@1 | Room capacity | The group room holds at most 12 people.
+
+Q01 first attempt: 5:30 p.m. [MD-02@1] • FAIL, time contradicts source.
+
+Q01 When does the equipment desk close on Saturdays?
+Retrieved: ['MD-02@1']
+Exact support: The equipment desk closes at 4:30 p.m. on Saturdays. Return loan items by then.
+Manual answer: 4:30 p.m. on Saturdays
+Verdict: ANSWER • PASS
+
+Q02 How far in advance must volunteers reserve binoculars?
+Retrieved: ['MD-03@1']
+Exact support: Volunteers must reserve binoculars at least one day before a guided walk.
+Manual answer: At least one day before a guided walk
+Verdict: ANSWER • PASS
+
+Q03 How many people can the group room hold?
+Retrieved: ['MD-04@1']
+Exact support: The group room holds at most 12 people.
+Manual answer: At most 12 people
+Verdict: ANSWER • PASS
+
+Q09 What is the parking fee?
+Retrieved: []
+Exact support: 
+Manual answer: Not found in the supplied handbook.
+Verdict: NOT_FOUND • PASS

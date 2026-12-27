@@ -1,0 +1,93 @@
+[
+  {
+    "id": "Q01",
+    "question": "When does the equipment desk close on Saturdays?",
+    "sources": [
+      "MD-02@2"
+    ],
+    "target": "Saturday equipment close 5:00 p.m."
+  },
+  {
+    "id": "Q02",
+    "question": "How far in advance must volunteers reserve binoculars?",
+    "sources": [
+      "MD-03@1"
+    ],
+    "target": "At least one day before a guided walk"
+  },
+  {
+    "id": "Q03",
+    "question": "How many people can the group room hold?",
+    "sources": [
+      "MD-04@1"
+    ],
+    "target": "Group room at most 12 people"
+  },
+  {
+    "id": "Q04",
+    "question": "When should you check in at the visitor desk before a guided walk?",
+    "sources": [
+      "MD-05@1"
+    ],
+    "target": "Visitor desk 15 minutes before departure"
+  },
+  {
+    "id": "Q05",
+    "question": "How much notice is required to cancel group room reservations?",
+    "sources": [
+      "MD-06@1"
+    ],
+    "target": "At least 24 hours before the booking"
+  },
+  {
+    "id": "Q06",
+    "question": "Where are water refills available?",
+    "sources": [
+      "MD-07@1"
+    ],
+    "target": "Water at the visitor desk"
+  },
+  {
+    "id": "Q07",
+    "question": "Where must a lost loan item be reported?",
+    "sources": [
+      "MD-08@1"
+    ],
+    "target": "Equipment desk before leaving"
+  },
+  {
+    "id": "Q08",
+    "question": "When does the visitor desk open on Saturdays?",
+    "sources": [
+      "MD-01@1"
+    ],
+    "target": "Visitor opens Saturday 9:00 a.m."
+  },
+  {
+    "id": "Q09",
+    "question": "What is the parking fee?",
+    "sources": [],
+    "target": "NOT_FOUND"
+  },
+  {
+    "id": "Q10",
+    "question": "When does the equipment desk close on Saturdays and how many people can the group room hold?",
+    "sources": [
+      "MD-02@2",
+      "MD-04@1"
+    ],
+    "target": "Saturday 5:00 p.m. and at most 12"
+  },
+  {
+    "id": "Q11",
+    "question": "Does the equipment desk charge a replacement fee for lost loan items?",
+    "sources": [],
+    "target": "NOT_FOUND"
+  },
+  {
+    "id": "Q12",
+    "question": "When does the desk open?",
+    "sources": [],
+    "target": "NEEDS_CLARIFICATION"
+  }
+]

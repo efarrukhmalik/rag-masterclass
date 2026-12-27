@@ -1,0 +1,35 @@
+{
+  "original": "field glasses",
+  "rewritten": "binoculars",
+  "before": {
+    "question": "field glasses",
+    "mode": "keyword",
+    "status": "NOT_FOUND",
+    "top_k": 3,
+    "hits": []
+  },
+  "after": {
+    "question": "binoculars",
+    "mode": "keyword",
+    "status": "EVIDENCE_ONLY",
+    "top_k": 3,
+    "hits": [
+      {
+        "doc_id": "MD-03",
+        "revision": 1,
+        "heading": "Binoculars",
+        "text": "Volunteers must reserve binoculars at least one day before a guided walk.",
+        "source_file": "handbook.json",
+        "provenance": "manifest.json#MD-03@1",
+        "status": "approved",
+        "active": true,
+        "access": "public",
+        "sha256": "83ebcfda0e5a78116c444eaa45444a95e0ab97f7beb9e5a9d887b03c18af9c1b",
+        "source_id": "MD-03@1",
+        "chunk_id": "MD-03@1#01",
+        "score": 1,
+        "rank": 1
+      }
+    ]
+  }
+}

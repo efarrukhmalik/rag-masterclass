@@ -1,0 +1,29 @@
+test_absence (test_access.Access.test_absence) ... ok
+test_exclusion (test_access.Access.test_exclusion) ... ok
+test_alias (test_baseline.Baseline.test_alias) ... ok
+test_order (test_baseline.Baseline.test_order) ... ok
+test_reject (test_citations.Citations.test_reject) ... ok
+test_shape (test_citations.Citations.test_shape) ... ok
+test_modes (test_cli.Command.test_modes) ... ok
+test_stops (test_cli.Command.test_stops) ... ok
+test_exact (test_context.Budget.test_exact) ... ok
+test_shape (test_embed.Adapter.test_shape) ... ok
+test_counts (test_evaluation.Metrics.test_counts) ... ok
+test_denominators (test_evaluation.Metrics.test_denominators) ... ok
+test_empty (test_evidence.Evidence.test_empty) ... ok
+test_round_trip (test_evidence.Evidence.test_round_trip) ... ok
+test_real (test_fusion.Fusion.test_real) ... ok
+test_swap (test_fusion.Fusion.test_swap) ... ok
+test_fake (test_generator.Transport.test_fake) ... ok
+test_join (test_multi.Parts.test_join) ... ok
+test_missing (test_multi.Parts.test_missing) ... ok
+test_angles (test_similarity.Geometry.test_angles) ... ok
+test_bad_input (test_similarity.Geometry.test_bad_input) ... ok
+test_projection (test_vectors.Vectors.test_projection) ... ok
+test_conflict (test_versions.Revision.test_conflict) ... ok
+test_current (test_versions.Revision.test_current) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.464s
+
+OK

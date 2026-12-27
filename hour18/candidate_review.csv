@@ -1,0 +1,5 @@
+fixture,shape,human,reason
+single,PASS,PASS,Current closing time
+double,PASS,PASS,Both cited facts covered
+wrong,PASS,REJECT,15 contradicts maximum 12
+unknown,REJECT,HOLD,Unknown citation

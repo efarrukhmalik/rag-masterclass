@@ -1,0 +1,56 @@
+{
+  "MD-01@1": {
+    "status": "approved",
+    "active": true,
+    "access": "public",
+    "sha256": "2aed326784f25d0d7760cc2df1f280750a672e7b773734a05c7ff16b052e5488"
+  },
+  "MD-02@1": {
+    "status": "archived",
+    "active": false,
+    "access": "public",
+    "sha256": "a45ae76d45a7e498c18cc338d698cf8f423f74f5c06192df5e7ce6066c54d65d"
+  },
+  "MD-03@1": {
+    "status": "approved",
+    "active": true,
+    "access": "public",
+    "sha256": "83ebcfda0e5a78116c444eaa45444a95e0ab97f7beb9e5a9d887b03c18af9c1b"
+  },
+  "MD-04@1": {
+    "status": "approved",
+    "active": true,
+    "access": "public",
+    "sha256": "35d073cb840e56f53cb65bfe4498e53d1606380fc2d38a947caea73c321aadde"
+  },
+  "MD-05@1": {
+    "status": "approved",
+    "active": true,
+    "access": "public",
+    "sha256": "f93df1265aed355bf36d222c39ab03284c7e95b8151d635f6e10e114ec037bb8"
+  },
+  "MD-06@1": {
+    "status": "approved",
+    "active": true,
+    "access": "public",
+    "sha256": "06af977a4c82ad9378f5795c3db2cd5b7823eb517546716bbaab3439fdee3061"
+  },
+  "MD-07@1": {
+    "status": "approved",
+    "active": true,
+    "access": "public",
+    "sha256": "86144720ef70aeca9a82fcc3fa6dee99297c029355fa5e3d7e11f4f66488872d"
+  },
+  "MD-08@1": {
+    "status": "approved",
+    "active": true,
+    "access": "public",
+    "sha256": "d830d549c784994589cf6ab5443145edae4a941047a5ddf43697d44ca68383f9"
+  },
+  "MD-02@2": {
+    "active": true,
+    "access": "public",
+    "status": "approved",
+    "sha256": "d65940a14bfb3e7589c210a4cecc21f967ba98621d0f3afbb5c2052e4500e6d9"
+  }
+}

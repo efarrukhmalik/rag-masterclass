@@ -1,0 +1,66 @@
+[
+  {
+    "doc_id": "MD-01",
+    "revision": 1,
+    "heading": "Visitor desk",
+    "text": "The visitor desk opens at 9:00 a.m. on Saturdays.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-01@1"
+  },
+  {
+    "doc_id": "MD-02",
+    "revision": 1,
+    "heading": "Equipment return",
+    "text": "The equipment desk closes at 4:30 p.m. on Saturdays. Return loan items by then.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-02@1"
+  },
+  {
+    "doc_id": "MD-03",
+    "revision": 1,
+    "heading": "Binoculars",
+    "text": "Volunteers must reserve binoculars at least one day before a guided walk.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-03@1"
+  },
+  {
+    "doc_id": "MD-04",
+    "revision": 1,
+    "heading": "Room capacity",
+    "text": "The group room holds at most 12 people.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-04@1"
+  },
+  {
+    "doc_id": "MD-05",
+    "revision": 1,
+    "heading": "Walk check-in",
+    "text": "For a guided walk, check in at the visitor desk 15 minutes before departure.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-05@1"
+  },
+  {
+    "doc_id": "MD-06",
+    "revision": 1,
+    "heading": "Room cancellations",
+    "text": "Group room reservations must be cancelled at least 24 hours before the booking.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-06@1"
+  },
+  {
+    "doc_id": "MD-07",
+    "revision": 1,
+    "heading": "Water refills",
+    "text": "Water refills are available at the visitor desk.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-07@1"
+  },
+  {
+    "doc_id": "MD-08",
+    "revision": 1,
+    "heading": "Lost loan items",
+    "text": "A lost loan item must be reported to the equipment desk before leaving.",
+    "source_file": "handbook.json",
+    "provenance": "manifest.json#MD-08@1"
+  }
+]

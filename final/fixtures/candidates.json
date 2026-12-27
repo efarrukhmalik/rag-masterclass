@@ -1,0 +1,71 @@
+{
+  "single": {
+    "status": "CANDIDATE",
+    "claims": [
+      {
+        "text": "Saturday equipment closing is 5:00 p.m.",
+        "citations": [
+          {
+            "source_id": "MD-02@2",
+            "quote": "The equipment desk closes at 5:00 p.m. on Saturdays."
+          }
+        ]
+      }
+    ],
+    "message": ""
+  },
+  "double": {
+    "status": "CANDIDATE",
+    "claims": [
+      {
+        "text": "Saturday equipment closing is 5:00 p.m.",
+        "citations": [
+          {
+            "source_id": "MD-02@2",
+            "quote": "The equipment desk closes at 5:00 p.m. on Saturdays."
+          }
+        ]
+      },
+      {
+        "text": "The room holds at most 12 people.",
+        "citations": [
+          {
+            "source_id": "MD-04@1",
+            "quote": "The group room holds at most 12 people."
+          }
+        ]
+      }
+    ],
+    "message": ""
+  },
+  "wrong": {
+    "status": "CANDIDATE",
+    "claims": [
+      {
+        "text": "The room holds 15 people.",
+        "citations": [
+          {
+            "source_id": "MD-04@1",
+            "quote": "The group room holds at most 12 people."
+          }
+        ]
+      }
+    ],
+    "message": ""
+  },
+  "unknown": {
+    "status": "CANDIDATE",
+    "claims": [
+      {
+        "text": "Saturday equipment closing is 5:00 p.m.",
+        "citations": [
+          {
+            "source_id": "MD-99@1",
+            "quote": "5:00 p.m."
+          }
+        ]
+      }
+    ],
+    "message": ""
+  }
+}

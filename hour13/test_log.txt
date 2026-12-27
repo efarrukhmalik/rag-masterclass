@@ -1,0 +1,17 @@
+test_alias (test_baseline.Baseline.test_alias) ... ok
+test_order (test_baseline.Baseline.test_order) ... ok
+test_exact (test_context.Budget.test_exact) ... ok
+test_shape (test_embed.Adapter.test_shape) ... ok
+test_empty (test_evidence.Evidence.test_empty) ... ok
+test_round_trip (test_evidence.Evidence.test_round_trip) ... ok
+test_real (test_fusion.Fusion.test_real) ... ok
+test_swap (test_fusion.Fusion.test_swap) ... ok
+test_fake (test_generator.Transport.test_fake) ... ok
+test_angles (test_similarity.Geometry.test_angles) ... ok
+test_bad_input (test_similarity.Geometry.test_bad_input) ... ok
+test_projection (test_vectors.Vectors.test_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.096s
+
+OK

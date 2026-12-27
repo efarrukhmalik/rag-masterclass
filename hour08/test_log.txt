@@ -1,0 +1,11 @@
+test_alias (test_baseline.Baseline.test_alias) ... ok
+test_order (test_baseline.Baseline.test_order) ... ok
+test_empty (test_evidence.Evidence.test_empty) ... ok
+test_round_trip (test_evidence.Evidence.test_round_trip) ... ok
+test_angles (test_similarity.Geometry.test_angles) ... ok
+test_bad_input (test_similarity.Geometry.test_bad_input) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.027s
+
+OK

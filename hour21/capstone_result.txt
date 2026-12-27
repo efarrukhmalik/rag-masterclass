@@ -1,0 +1,6 @@
+Structure only single CANDIDATE
+Structure only double CANDIDATE
+Structure only wrong CANDIDATE
+Unknown ID held
+MODEL_NOT_RUN
+Human review required
